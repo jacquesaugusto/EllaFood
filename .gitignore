@@ -1,0 +1,36 @@
+# Saída de compilação
+Win32/
+Win64/
+Win64x/
+Android/
+Android64/
+iOSDevice64/
+iOSSimARM64/
+OSX64/
+OSXARM64/
+Linux64/
+*.dcu
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.map
+*.drc
+*.rsm
+*.tds
+
+# Arquivos locais da IDE Delphi
+__history/
+__recovery/
+*.local
+*.identcache
+*.dsk
+*.tvsconfig
+*.stat
+*.~*
+
+# Dependências do Boss (restaurar com "boss install")
+modules/
+
+# Claude Code
+.claude/worktrees/
